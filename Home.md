@@ -1,6 +1,6 @@
 # `ogallagher/papagayo-ng`
 
-## Branching and pull requests to parent repo **morevnaproject-org/papagayo-ng**
+## Branching and pull requests to parent repo
 
 **master** Least updated branch; generally in sync w parent master.
 
